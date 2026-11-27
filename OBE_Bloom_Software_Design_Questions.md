@@ -1,7 +1,7 @@
 # OBE-Based Question Set (Bloom's Taxonomy): Software Design
 
 **Name:** Shayla Akter | **ID:** IT24022
-**Course:** Software Engineering (Software Design module) | **Course code:** ____________
+**Course:** Software Engineering (Software Design module) 
 **Source material:** SoftEng-Design lecture slides
 **Total marks:** 40
 
@@ -345,6 +345,4 @@ class Main {
 }
 ```
 
-**Adding a new mode (cycling)**
 
-Create a new class `CyclingStrategy implements RouteStrategy` and pass it to `setStrategy(...)`. The `Navigator` class does not change, because it only knows the `RouteStrategy` interface. This is the main benefit of Strategy: new algorithms can be added without changing the Context, complex `if/else` conditionals for choosing the mode are avoided, and the algorithm can be swapped at runtime. A liability is that the number of objects in the application increases.
